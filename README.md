@@ -1,9 +1,10 @@
-# 键鼠电量（mchose.g98v3-battery）
+# 键鼠电量（迈从 G98 V3 + 罗技 G304X）
 
 岛仔状态页插件：在状态页和岛上常驻位查看鼠标、键盘的电量与充电状态，电量低于 20% 时提醒。支持迈从 G98 V3 键盘 + 罗技 G304X 鼠标（双设备），通过本机桥接服务读取 HID 电量数据。
 
 - 作者 / 维护者：[@vic14420](https://github.com/vic14420)
 - 当前版本：1.2.5
+- 插件 ID：`mchose.g98v3-battery`（上游登记 ID，沿用最初命名，不可更改）
 - 上游收录：已合并进 [Renly1994/xiaotang-daozai-plugins](https://github.com/Renly1994/xiaotang-daozai-plugins)（[PR #375](https://github.com/Renly1994/xiaotang-daozai-plugins/pull/375)，2026-12-13 合并），并在上游 `plugin-maintainers.json` 中登记为该插件维护者；同时分发于岛仔集市与 Gitee 镜像。
 - 许可证：MIT
 
